@@ -1567,6 +1567,53 @@ html[data-theme="dark"] main :where(
   color: inherit !important;
 }
 
+/* WhatsApp registration confirmation: the light gradient must not survive
+   while the global dark-theme text rules switch its copy to light colors. */
+html[data-theme="dark"] .activity-registration-whatsapp-card {
+  border-color: #26694b;
+  border-top-color: #35c977;
+  background:
+    radial-gradient(circle at 12% 0%, rgb(53 201 119 / 17%), transparent 36%),
+    linear-gradient(135deg, #0d302c 0%, #0a2930 55%, #0b263d 100%);
+  color: #eafff1;
+  box-shadow:
+    0 14px 34px rgb(0 7 14 / 32%),
+    inset 0 1px 0 rgb(139 235 174 / 8%);
+}
+
+html[data-theme="dark"] .activity-registration-whatsapp-icon {
+  border: 1px solid #2a7652;
+  background: #0d3929;
+  color: #6be39a;
+  box-shadow: inset 0 1px 0 rgb(177 255 205 / 7%);
+}
+
+html[data-theme="dark"] .activity-registration-whatsapp-heading span {
+  color: #9bdcaf !important;
+}
+
+html[data-theme="dark"] .activity-registration-whatsapp-heading h2 {
+  color: #edfff3 !important;
+}
+
+html[data-theme="dark"] .activity-registration-whatsapp-title {
+  color: #c5dfcf !important;
+}
+
+html[data-theme="dark"] .activity-registration-whatsapp-card .activity-registration-whatsapp-link {
+  border: 1px solid #35b96d;
+  background: #168448;
+  color: #ffffff !important;
+  box-shadow: 0 8px 20px rgb(0 8 5 / 24%);
+}
+
+html[data-theme="dark"] .activity-registration-whatsapp-card .activity-registration-whatsapp-link:hover,
+html[data-theme="dark"] .activity-registration-whatsapp-card .activity-registration-whatsapp-link:focus-visible {
+  border-color: #55d58a;
+  background: #1b9853;
+  color: #ffffff !important;
+}
+
 @media (max-width: 1100px) {
   .mobile-navigation {
     display: flex;
